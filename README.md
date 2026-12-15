@@ -12,7 +12,7 @@ Built in **Unreal Engine 5.7**.
 
 | Name | Role |
 |---|---|
-| Arshia Masouleh | Team lead, project manager, repository owner |
+| Arshia Masouleh | Team lead, project manager |
 | George Hepworth | Developer — thief character, detection, interaction, laser, alarm, menus |
 | Owen Wilby | Developer — guard AI, pickups, point system, extraction, vault door |
 | Nathan Oxley | Lead designer |
