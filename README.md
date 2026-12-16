@@ -179,9 +179,47 @@ Then add a line to the dev diary.
 
 All assets must be free and licensed for our use. Add anything new to the table below and tell Abdulla.
 
-| Asset | Creator | Licence |
-|---|---|---|
-| Wooden Door (door and door frame meshes) | kellett66, via Fab | CC BY 4.0 |
-| Burglar alarm siren | vyclops, via Freesound (`717414`) | CC0 |
+| Asset | Type | Source (link) | Licence | Credit needed? | AI-generated? | Added by | Checked by | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Low Poly 3D Office Set #2 (VNB). Folder: OfficePackHighPoly | 3D models, textures | itch.io, by VNBP (Leo): https://vnbp.itch.io/low-poly-3d-office-set-2-vnb | CC BY 4.0 | Yes: credit VNBP (Leo) | No | Owen | Abdulla | Approved |
+| Office low poly pack. Folder: OfficePackLowPoly | 3D models | itch.io, by MrEliptik: https://mreliptik.itch.io/office-low-poly-pack | CC0 | No | No | Owen | Abdulla | Approved |
+| Warehouse (Quixel Megascans), 85 assets | 3D models, textures | Fab, by Quixel Megascans: https://www.fab.com/listings/a3149fab-3906-4043-b6ee-3937b752a06c | Fab Standard License (free) | No | No | Owen | Abdulla | Approved |
+| Quantum Modular Character Free Sample | 3D character | Fab, by Quantum Assets: https://fab.com/s/f0475e248da1 | Fab Standard License (free) | No | No | Owen | Abdulla | Approved |
+| Double Metal Shelving Unit | 3D model | Fab, by Jimbogies: https://fab.com/s/b94f4d731831 | CC BY (Creative Commons Attribution) | Yes: credit Jimbogies | No | Arshia | Abdulla | Approved |
+| Lockers | 3D model | Fab, by Normal Map Enjoyer: https://fab.com/s/54c40e2fabb8 | CC BY (Creative Commons Attribution) | Yes: credit Normal Map Enjoyer | No | Arshia | Abdulla | Approved |
+| Rusty oil barrels | 3D model | Fab, by Helindu.Art: https://fab.com/s/f3b5e137f68f | CC BY (Creative Commons Attribution) | Yes: credit Helindu.Art | No | Arshia | Abdulla | Approved |
+| Stylized Crate | 3D model | Fab, by BAJ: https://fab.com/s/828e6a3fe275 | CC BY (Creative Commons Attribution) | Yes: credit BAJ | No | Arshia | Abdulla | Approved |
+| Container (Low Poly) | 3D model | Fab, by Joukeh: https://fab.com/s/ccafd88e4be0 | CC BY (Creative Commons Attribution) | Yes: credit Joukeh | No | Arshia | Abdulla | Approved |
+| Pallet metallic 01v2 | 3D model | Fab, by Simple Assets Store: https://fab.com/s/d866f5f4a0e7 | CC BY (Creative Commons Attribution) | Yes: credit Simple Assets Store | No | Arshia | Abdulla | Approved |
+| Wheelbarrow | 3D model | Fab, by Eleanie: https://fab.com/s/2d3da4d597e1 | CC BY (Creative Commons Attribution) | Yes: credit Eleanie | No | Arshia | Abdulla | Approved |
+| Realistic Traffic Cone - Free Model | 3D model | Fab, by AshenCut: https://fab.com/s/f7a532599e68 | CC BY (Creative Commons Attribution) | Yes: credit AshenCut | No | Arshia | Abdulla | Approved |
+| Dirty Rusty Skip - Low Poly Game Ready | 3D model | Fab, by Gobby: https://fab.com/s/ce4ec3806d05 | CC BY (Creative Commons Attribution) | Yes: credit Gobby | No | Arshia | Abdulla | Approved |
+| Surveillance camera | 3D model | Fab, by Gabriel Farias: https://fab.com/s/01409374e7b8 | CC BY 4.0 | Yes: credit Gabriel Farias | No | Arshia | Abdulla | Approved |
+| Switch Box Game Model (security panel) | 3D model | Fab, by Malovsky Store: https://fab.com/s/5ef23528e9ec | CC BY 4.0 | Yes: credit Malovsky Store | No | Arshia | Abdulla | Approved |
+| Window Low Poly | 3D model | Fab, by Wowic: https://fab.com/s/d5b8914c02fd | Fab Standard License | No | No | Arshia | Abdulla | Approved |
+| Electrical Box (laser beam, 1 of 2) | 3D model | Fab, by Quixel Megascans: https://fab.com/s/c54d9f661747 | Fab Standard License (free) | No | No | Arshia | Abdulla | Approved |
+| Electrical Box (laser beam, 2 of 2) | 3D model | Fab, by Quixel Megascans: https://fab.com/s/5024cf9a693b | Fab Standard License (free) | No | No | Arshia | Abdulla | Approved |
+| Kitchen Ambience During Daytime .wav | Sound | Freesound, by Joao_Janz: https://freesound.org/people/Joao_Janz/sounds/473723/ | CC0 | No | No | Owen | Abdulla | Approved |
+| pickup_generic.wav | Sound | Freesound, by slamaxu: https://freesound.org/people/slamaxu/sounds/509879/ | CC0 | No | Not stated | Owen | Abdulla | Approved |
+| thin metal sliding door close shut | Sound | Freesound, by kernschall: https://freesound.org/people/kernschall/sounds/411109/ | CC BY 4.0 | Yes: credit kernschall | Not stated | Owen | Abdulla | Approved |
+| burglar alarm siren long alert warning sound 3 | Sound | Freesound, by vyclops: https://freesound.org/people/vyclops/sounds/717414/ | CC0 | No | No | Arshia | Abdulla | Approved |
+| Diamond | 3D model | Fab, by Karolina Renkiewicz: https://www.fab.com/listings/ed7a6a47-4a57-4e04-a4bc-fb0f4003f685 | Fab Standard License (free) | No | No | Arshia | Abdulla | Approved |
+| Survival Character | 3D model | Fab, by Arberry: https://www.fab.com/listings/11d20d01-b764-4936-8163-cb20d05c369e | Fab Standard License (free) | No | No | Arshia | Abdulla | Approved |
 
-> The full approved asset list, including the Fab prop kits, Megascans scans and the Survival Character, is maintained separately — ask Abdulla.
+### Credits
+
+These assets are used under a Creative Commons Attribution licence, which requires credit to the creator.
+
+- "Low Poly 3D Office Set #2 (VNB)" by VNBP (Leo), from itch.io (CC BY 4.0): https://vnbp.itch.io/low-poly-3d-office-set-2-vnb
+- "Double Metal Shelving Unit" by Jimbogies, from Fab (CC BY): https://fab.com/s/b94f4d731831
+- "Lockers" by Normal Map Enjoyer, from Fab (CC BY): https://fab.com/s/54c40e2fabb8
+- "Rusty oil barrels" by Helindu.Art, from Fab (CC BY): https://fab.com/s/f3b5e137f68f
+- "Stylized Crate" by BAJ, from Fab (CC BY): https://fab.com/s/828e6a3fe275
+- "Container (Low Poly)" by Joukeh, from Fab (CC BY): https://fab.com/s/ccafd88e4be0
+- "Pallet metallic 01v2" by Simple Assets Store, from Fab (CC BY): https://fab.com/s/d866f5f4a0e7
+- "Wheelbarrow" by Eleanie, from Fab (CC BY): https://fab.com/s/2d3da4d597e1
+- "Realistic Traffic Cone - Free Model" by AshenCut, from Fab (CC BY): https://fab.com/s/f7a532599e68
+- "Dirty Rusty Skip - Low Poly Game Ready" by Gobby, from Fab (CC BY): https://fab.com/s/ce4ec3806d05
+- "Surveillance camera" by Gabriel Farias, from Fab (CC BY 4.0): https://fab.com/s/01409374e7b8
+- "Switch Box Game Model" by Malovsky Store, from Fab (CC BY 4.0): https://fab.com/s/5ef23528e9ec
+- "thin metal sliding door close shut" by kernschall, from Freesound (CC BY 4.0): https://freesound.org/people/kernschall/sounds/411109/
